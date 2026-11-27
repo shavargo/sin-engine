@@ -7,10 +7,15 @@
 
 An open-source engine chassis for **SiN 1 Multiplayer**, built on the id Software **Quake II** GPL codebase with protocol, asset, and renderer compatibility for the Steam release.
 
+> [!WARNING]
+> **Project Status: Parked / On Hold**
+>
+> Development on `sin-engine` is parked for now, and I may or may not return to it in the future. The repository is left public as-is for reference or for anyone interested in forking or building on it under the GPLv2 license.
+
 > [!TIP]
 > **Dedicated Server**: `sin_ded.exe` is functional and works out-of-the-box with the unmodified **stock SiN Gold client from Steam** as well as `sin_client.exe`!
 >
-> **Client Executable Status**: `sin_client.exe` features modernized SDL2 platform support, widescreen resolutions, authentic 3D menus, model rendering, viewmodel attachments, and client-side weapon effects. Advanced particle and beam systems are in active development.
+> **Client Executable Status**: `sin_client.exe` features modernized SDL2 platform support, widescreen resolutions, authentic 3D menus, model rendering, viewmodel attachments, and client-side weapon effects. Advanced particle and beam systems remain incomplete.
 
 ---
 
@@ -50,13 +55,13 @@ An open-source engine chassis for **SiN 1 Multiplayer**, built on the id Softwar
 | **OpenGL Renderer** | :white_check_mark: Functional | SWL texture loading with palette decode, conback `.tga`, SINMDL 3D mesh rendering, depth-hack for first-person models, translucent glass/window alpha sorting, SiN `.spr` text sprite effects, and multi-skin support |
 | **Platform Layer** | :white_check_mark: Functional | Modern SDL2 backend with widescreen/high-DPI display, raw relative mouse input, borderless fullscreen, and OGG audio streaming |
 | **3D Menu & Console** | :white_check_mark: Functional | Authentic SiN 3D interactive main menu (`menu3d.c`) and 3D textured console (`console3d.c`) |
-| **View Weapon Models** | :construction: In Progress | Parented first-person weapon models attach properly to player; idle, firing, and reload animation state transitions and loop behaviors are under active refinement |
-| **Client Effects System**| :construction: In Progress | Initial `.def` frame command execution framework (`cl_modelcmds.c`) implemented; texture binding for spawned effect models/sprites, particle textures, and specialized beams (`shootbeam`) are being addressed |
-| **Client Playability** | :construction: In Progress | In-game rendering, movement, and multiplayer connectivity are functional; advanced particle systems, weapon beams, and world surface translucency (glass) are ongoing |
+| **View Weapon Models** | :construction: Incomplete | Parented first-person weapon models attach properly to player; idle, firing, and reload animation state transitions and loop behaviors remain incomplete |
+| **Client Effects System**| :construction: Incomplete | Initial `.def` frame command execution framework (`cl_modelcmds.c`) implemented; texture binding for spawned effect models/sprites, particle textures, and specialized beams (`shootbeam`) remain unfinished |
+| **Client Playability** | :construction: Incomplete | In-game rendering, movement, and multiplayer connectivity are functional; advanced particle systems, weapon beams, and world surface translucency (glass) remain unfinished |
 
-### Known Limitations & Immediate Worklist
+### Known Limitations & Unfinished Work
 
-The following items are actively identified for resolution when development resumes:
+Key areas left unfinished at the time the project was parked:
 
 - **Weapon View Model Animations**: View model animation playback issues (weapons getting stuck in loops, failing to cycle, or jittering during state transitions).
 - **Specialized Weapon Effects**: Beam weapons (`shootbeam` for Bee, Stunner, Lightning), `explosion` events, and footstep sound dispatch (`footstep`).
@@ -141,7 +146,7 @@ connect 127.0.0.1:27910
 
 ## Contributing
 
-Contributions, bug reports, and pull requests are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details on code style and pull request procedures.
+This project is currently parked and not actively maintained, so issues and pull requests may not be reviewed. You are welcome to fork the repository and continue development independently under the terms of the GPLv2 license. See [CONTRIBUTING.md](CONTRIBUTING.md) for existing repository conventions.
 
 ---
 
